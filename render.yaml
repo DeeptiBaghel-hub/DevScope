@@ -1,0 +1,18 @@
+# Render Blueprint: deploys the backend API on Render's free plan.
+# (The frontend is deployed separately on Vercel; see README.)
+services:
+  - type: web
+    name: devscope-api
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: GITHUB_TOKEN   # optional, a token with NO scopes
+        sync: false
+      - key: CORS_ORIGIN    # your Vercel URL, e.g. https://devscope.vercel.app
+        sync: false

@@ -1,0 +1,16 @@
+{
+  "name": "devscope",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DevScope: GitHub profile analytics (React frontend + Express backend)",
+  "author": "Deepti Baghel <https://github.com/DeeptiBaghel-hub>",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n api,web -c blue,magenta \"npm --prefix backend run dev\" \"npm --prefix frontend start\"",
+    "test": "npm --prefix backend test && npm --prefix frontend run test:ci",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
