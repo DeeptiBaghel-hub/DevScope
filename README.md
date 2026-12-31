@@ -4,8 +4,8 @@ A full-stack web app: search any GitHub username and get an interactive dashboar
 
 **Author:** [Deepti Baghel](https://github.com/DeeptiBaghel-hub) · [LinkedIn](https://www.linkedin.com/in/deepti-baghel-a37491327)
 
-> **Live demo:** _add your Vercel link here_ · **API:** _add your Render link here_  
-> **Screenshots:** _add `docs/overview.png`, `docs/dark.png`, `docs/mobile.png` from your deployed site_
+> **Deployment:** Follow the Render + Vercel steps below to deploy the API and frontend. Add public demo/API URLs here only after verifying the deployments.  
+> **Screenshots:** Add `docs/overview.png`, `docs/dark.png`, and `docs/mobile.png` after capturing the deployed interface.
 
 ## 🧱 How it fits together
 
